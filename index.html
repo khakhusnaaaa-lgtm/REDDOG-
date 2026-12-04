@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reddog Lezat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navdiv">
+
+            <div class="logo">
+                <img src="reddog-removebg-preview.png" alt="Logo Reddog">
+                <h2>REDDOG <span>LEZAT</span></h2>
+            </div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order">Order</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- HOME -->
+    <section class="intro" id="home">
+
+        <div class="intro-image">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwvBkwnVM0zoE_XbWFKlmKBY3u0hUdBzrae5YfzigpK-6_hIbIfNHG6zU&s=10"
+                alt="Korean Hotdog Reddog">
+        </div>
+
+        <div class="intro-text">
+            <h1>ANNYEONG<br>KAMCHIGII!</h1>
+
+            <p>
+                Reddog adalah restoran Korea yang menyajikan
+                Korean Snack dan Topokki dengan kualitas yang baik,
+                rasa yang unik dan harga yang terjangkau.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section id="menu">
+
+        <!-- KOREAN SNACK -->
+        <div id="default-carousel">
+
+            <div class="heading">
+                <h1>Korean Snack Collection</h1>
+            </div>
+
+            <div class="carousel-area">
+
+                <button class="ctrl prev" id="prev">❮</button>
+
+                <div class="viewport" id="viewport">
+
+                    <div class="track" id="track">
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpDGqvl91FciUvZ3jNw0V30qs5x5q0fqsrGE6qXfMmwqS3ie2mb1BI2zyP&s=10"
+                                alt="Original">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE8iYl-CQCG-8SupzUzaq9Taxkxq8V7p6nUxnSzhCNCaFtFamwqN2bayc&s=10"
+                                alt="Mozzarella Sausage">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/b0c447f5-0ced-4890-a36e-c62aaf54c53b_menu-item-image_1706674244924.jpg"
+                                alt="Mozzarella">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5EJVhLdCp8wGaXwAaiV3tyoGRWTY56Y8RupTSMjf4zQ&s"
+                                alt="Potato">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZsytX9XJJc3a_mw4yHuiJuR7XPU-1Nyi-XTln-12l1VVnPO7VGla0-xze&s=10"
+                                alt="Potato Mozza Sausage">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/1ae1234d-81d4-43ee-88c3-85ed1857f3b5_menu-item-image_1706674030177.jpg?auto=format"
+                                alt="Potato Mozzarella">
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="ctrl next" id="next">❯</button>
+
+            </div>
+
+            <div class="info">
+                <h3 id="title"></h3>
+                <div id="rate" class="rate"></div>
+
+                <div class="prices">
+                    <div class="price">
+                        <span>Harga</span>
+                        <b id="pS"></b>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dots" id="dots"></div>
+
+        </div>
+
+
+        <!-- TOPOKKI -->
+        <div id="topokki">
+
+            <div class="heading">
+                <h1>Topokki Collection</h1>
+            </div>
+
+            <div class="carousel-area">
+
+                <button class="ctrl prev" id="top-prev">❮</button>
+
+                <div class="viewport" id="top-viewport">
+
+                    <div class="track" id="top-track">
+
+                        <div class="slide">
+                            <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/0247ca8e-f6b2-45c5-b4a6-1c8527666f30_menu-item-image_1742197497556.jpg"
+                                alt="Topokki Original">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d2e61519-7053-4ef0-96ad-24355878ea1d_menu-item-image_1742197526638.jpg"
+                                alt="Topokki Mozza">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPH2oi0k-4hZQFREEmvo8IYJiSrGrvnhzkhqmyF7Tjbw&s"
+                                alt="Topokki Rose">
+                        </div>
+
+                        <div class="slide">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhofF6Q9aUy6Tb9EB0y6fb7956TtX5Tsu1fP4yyos96J4jsRVai6zb9mKz&s=10"
+                                alt="Topokki Carbonara">
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="ctrl next" id="top-next">❯</button>
+
+            </div>
+
+            <div class="info">
+                <h3 id="top-title">Topokki Original</h3>
+                <div class="rate" id="top-rate">⭐ 4.8</div>
+
+                <div class="prices">
+
+                    <div class="price">
+                        <span id="top-small-label">Small</span>
+                        <b id="top-small">Rp 28.200</b>
+                    </div>
+
+                    <div class="price" id="top-medium-box">
+                        <span>Medium</span>
+                        <b id="top-medium">Rp 39.100</b>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="dots" id="top-dots"></div>
+
+        </div>
+
+
+        <!-- COMBO -->
+        <div id="combo">
+
+            <div class="heading">
+                <h1>Combo Collection</h1>
+            </div>
+
+            <div class="combo-carousel">
+
+                <div class="combo-viewport">
+
+                    <div class="combo-track" id="combo-track">
+
+                        <div class="combo-slide">
+                            <img src="combo reddog.jpg"
+                                alt="Reddog Combo Menu">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="combo-dots" id="combo-dots"></div>
+
+        </div>
+
+    </section>
+
+    <section class="sauce-section">
+    <h1>Sauce Collection</h1>
+    <p class="subtitle">Pilih saus favoritmu!</p>
+
+    <div class="sauce-container">
+
+        <div class="sauce-card">
+            <img src="cheese sauce.jpg" alt="Cheese Sauce">
+            <h3>Cheese Sauce</h3>
+        </div>
+
+        <div class="sauce-card">
+            <img src="chili sauce.jpg" alt="Chili Sauce">
+            <h3>Chili Sauce</h3>
+        </div>
+
+        <div class="sauce-card">
+            <img src="tomato sauce.jpg" alt="Tomato Sauce">
+            <h3>Tomato Sauce</h3>
+        </div>
+
+        <div class="sauce-card">
+            <img src="honey mustard sauce.jpg" alt="Honey Mustard Sauce">
+            <h3>Honey Mustard Sauce</h3>
+        </div>
+
+        <div class="sauce-card">
+            <img src="secret sauce.jpg" alt="Secret Sauce">
+            <h3>Secret Sauce</h3>
+        </div>
+
+        <div class="sauce-card">
+            <img src="cheese mayo sauce.jpg" alt="cheese mayonanaise sauce">
+            <h3>cheese mayonanaise sauce</h3>
+        </div>
+
+    </div>
+</section>
+
+    </section>
+
+    <!-- ORDER -->
+    <section class="pesan" id="order">
+
+        <main class="content">
+
+            <h2>Cara Pemesanan</h2>
+
+            <p>
+                Lagi pengen Reddog tapi bingung cara ordernya?
+                Tenang, kamu bisa pesan langsung di gerai maupun
+                lewat aplikasi seperti GrabFood. Ikuti langkah
+                mudah di bawah ini ya!
+            </p>
+
+            <div class="cards">
+
+                <div class="cardd">
+                    <h3>Langkah Pertama</h3>
+                    <p>
+                        Cari outlet Reddog terdekat dari lokasimu,
+                        baik lewat Google Maps maupun aplikasi GrabFood.
+                    </p>
+                </div>
+
+                <div class="cardd">
+                    <h3>Langkah Kedua</h3>
+                    <p>
+                        Pilih menu favoritmu dan tentukan cara pemesanan:
+                        datang langsung ke gerai (dine-in / take away)
+                        atau pesan antar via GrabFood.
+                    </p>
+                </div>
+
+                <div class="cardd">
+                    <h3>Langkah Ketiga</h3>
+                    <p>
+                        Pilih varian saus atau topping sesuai selera,
+                        selesaikan pembayaran, dan pesanan siap dinikmati!
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="info-text">
+                Mudah sekali, bukan? Saat ini Reddog sudah memiliki
+                lebih dari 100 gerai yang tersebar di berbagai pulau
+                besar di Indonesia, serta telah resmi
+                <strong>bersertifikat halal MUI dan BPJPH</strong>
+                sehingga aman dinikmati siapa saja.
+            </p>
+
+            <p class="info-text">
+                Karena banyak hadir di pusat perbelanjaan dan tersedia
+                di layanan pesan antar, kamu bisa menikmati Reddog
+                dengan praktis di mana saja. Cek daftar lokasi gerai
+                lengkapnya melalui
+                <a href="https://reddog.co.id" target="_blank"
+                    rel="noopener noreferrer" class="content-link">
+                    website resmi Reddog
+                </a>.
+            </p>
+
+        </main>
+
+    </section>
+
+
+<!-- FOOTER -->  
+<footer class="footer">  
+
+    <div class="contact">  
+
+        <div>  
+            <h4>Website Resmi</h4>  
+            <p>  
+                <a href="https://reddog.co.id" target="_blank">  
+                    www.reddog.co.id  
+                </a>  
+            </p>  
+        </div>  
+
+        <div>  
+            <h4>Instagram</h4>  
+            <p>  
+                <a href="https://www.instagram.com/official.reddog?avpt=c3VpbXJ2aHlqY215" target="_blank">  
+                    @official.reddog  
+                </a>  
+            </p>  
+        </div>  
+
+        <div>  
+            <h4>TikTok</h4>  
+            <p>  
+                <a href="https://www.tiktok.com/@reddog.id?_r=1&_t=ZS-9BkmYkHFiSu" target="_blank">  
+                    @reddog.id  
+                </a>  
+            </p>  
+        </div>  
+
+        <div>  
+            <h4>Facebook</h4>  
+            <p>  
+                <a href="https://www.facebook.com/reddog.id" target="_blank">  
+                    Reddog - Topokki &amp; Hotdog  
+                </a>  
+            </p>  
+        </div>  
+
+    </div>  
+
+    <p class="copy">&copy; 2026 Reddog Indonesia</p>  
+
+</footer>
+</body>
+</html>
